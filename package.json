@@ -1,0 +1,13 @@
+{
+  "name": "nsu-bus-notify-terms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Terms & Conditions website for the NSU Bus Notify app.",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
